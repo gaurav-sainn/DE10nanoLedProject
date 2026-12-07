@@ -1,0 +1,150 @@
+# Reading pref.tcl
+# //  Questa Altera Starter FPGA Edition-64
+# //  Version 2025.2 win64 May 31 2025
+# //
+# // Unpublished work. Copyright 2025 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# do top_run_msim_rtl_verilog.do
+# if ![file isdirectory top_iputf_libs] {
+# 	file mkdir top_iputf_libs
+# }
+# 
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Questa Altera Starter FPGA Edition-64 vmap 2025.2 Lib Mapping Utility 2025.05 May 31 2025
+# vmap work rtl_work 
+# ** Note: (vmap-220) 'c:/quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
+# Copying c:/quartus/questa_fse/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# 
+###### Libraries for IPUTF cores 
+###### End libraries for IPUTF cores 
+###### MIF file copy and HDL compilation commands for IPUTF cores 
+# 
+# 
+# vlog "C:/QuartusPrimeProjects/DE10nanoLedProject/pll_125_sim/pll_125.vo"
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 11:05:32 on Sep 10,2026
+# vlog -reportprogress 300 C:/QuartusPrimeProjects/DE10nanoLedProject/pll_125_sim/pll_125.vo 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module pll_125
+# 
+# Top level modules:
+# 	pll_125
+# End time: 11:05:32 on Sep 10,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog  -work work +incdir+C:/QuartusPrimeProjects/DE10nanoLedProject {C:/QuartusPrimeProjects/DE10nanoLedProject/top.v}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 11:05:32 on Sep 10,2026
+# vlog -reportprogress 300 -work work "+incdir+C:/QuartusPrimeProjects/DE10nanoLedProject" C:/QuartusPrimeProjects/DE10nanoLedProject/top.v 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 11:05:32 on Sep 10,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog  -work work +incdir+C:/QuartusPrimeProjects/DE10nanoLedProject {C:/QuartusPrimeProjects/DE10nanoLedProject/debounce.v}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 11:05:33 on Sep 10,2026
+# vlog -reportprogress 300 -work work "+incdir+C:/QuartusPrimeProjects/DE10nanoLedProject" C:/QuartusPrimeProjects/DE10nanoLedProject/debounce.v 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module debounce
+# 
+# Top level modules:
+# 	debounce
+# End time: 11:05:33 on Sep 10,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog  -work work +incdir+C:/QuartusPrimeProjects/DE10nanoLedProject {C:/QuartusPrimeProjects/DE10nanoLedProject/tb_top.v}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 11:05:33 on Sep 10,2026
+# vlog -reportprogress 300 -work work "+incdir+C:/QuartusPrimeProjects/DE10nanoLedProject" C:/QuartusPrimeProjects/DE10nanoLedProject/tb_top.v 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module top_tb
+# 
+# Top level modules:
+# 	top_tb
+# End time: 11:05:33 on Sep 10,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work -voptargs="+acc"  top_tb
+# ** Note: (vsim-220) 'modelsim.ini' is used as the ini file.
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work -voptargs=""+acc"" top_tb 
+# Start time: 11:05:33 on Sep 10,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vopt-220) 'modelsim.ini' is used as the ini file.
+# ** Warning: C:/QuartusPrimeProjects/DE10nanoLedProject/pll_125_sim/pll_125.vo(46): (vopt-2685) [TFMPC] - Too few port connections for 'pll_125_altera_pll_altera_pll_i_639'.  Expected 26, found 5.
+# ** Warning: C:/QuartusPrimeProjects/DE10nanoLedProject/pll_125_sim/pll_125.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'zdbfbclk'.
+# ** Warning: C:/QuartusPrimeProjects/DE10nanoLedProject/pll_125_sim/pll_125.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'cascade_out'.
+# ** Warning: C:/QuartusPrimeProjects/DE10nanoLedProject/pll_125_sim/pll_125.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'extclk_out'.
+# ** Warning: C:/QuartusPrimeProjects/DE10nanoLedProject/pll_125_sim/pll_125.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'loaden'.
+# ** Warning: C:/QuartusPrimeProjects/DE10nanoLedProject/pll_125_sim/pll_125.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'lvds_clk'.
+# ** Warning: C:/QuartusPrimeProjects/DE10nanoLedProject/pll_125_sim/pll_125.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'phout'.
+# ** Warning: C:/QuartusPrimeProjects/DE10nanoLedProject/pll_125_sim/pll_125.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'clkbad'.
+# ** Warning: C:/QuartusPrimeProjects/DE10nanoLedProject/pll_125_sim/pll_125.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'activeclk'.
+# ** Warning: C:/QuartusPrimeProjects/DE10nanoLedProject/pll_125_sim/pll_125.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'reconfig_from_pll'.
+# ** Warning: C:/QuartusPrimeProjects/DE10nanoLedProject/pll_125_sim/pll_125.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'phase_done'.
+# ** Warning: C:/QuartusPrimeProjects/DE10nanoLedProject/pll_125_sim/pll_125.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'fboutclk'.
+# ** Warning: C:/QuartusPrimeProjects/DE10nanoLedProject/pll_125_sim/pll_125.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'cclk'.
+# ** Warning: C:/QuartusPrimeProjects/DE10nanoLedProject/pll_125_sim/pll_125.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'adjpllin'.
+# ** Warning: C:/QuartusPrimeProjects/DE10nanoLedProject/pll_125_sim/pll_125.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'extswitch'.
+# ** Warning: C:/QuartusPrimeProjects/DE10nanoLedProject/pll_125_sim/pll_125.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'reconfig_to_pll'.
+# ** Warning: C:/QuartusPrimeProjects/DE10nanoLedProject/pll_125_sim/pll_125.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'cntsel'.
+# ** Warning: C:/QuartusPrimeProjects/DE10nanoLedProject/pll_125_sim/pll_125.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'scanclk'.
+# ** Warning: C:/QuartusPrimeProjects/DE10nanoLedProject/pll_125_sim/pll_125.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'num_phase_shifts'.
+# ** Warning: C:/QuartusPrimeProjects/DE10nanoLedProject/pll_125_sim/pll_125.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'updn'.
+# ** Warning: C:/QuartusPrimeProjects/DE10nanoLedProject/pll_125_sim/pll_125.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'phase_en'.
+# ** Warning: C:/QuartusPrimeProjects/DE10nanoLedProject/pll_125_sim/pll_125.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'refclk1'.
+# ** Note: (vopt-143) Recognized 1 FSM in module "dps_extra_kick(fast)".
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=23.
+# Loading work.top_tb(fast)
+# Loading work.top(fast)
+# Loading work.pll_125(fast)
+# Loading sv_std.std
+# Loading altera_lnsim_ver.altera_lnsim_functions(fast)
+# Loading altera_lnsim_ver.altera_pll(fast)
+# Loading altera_lnsim_ver.dps_extra_kick(fast)
+# Loading altera_lnsim_ver.dprio_init(fast)
+# Loading altera_lnsim_ver.altera_generic_pll_functions(fast)
+# Loading altera_lnsim_ver.generic_pll(fast)
+# Loading work.debounce(fast)
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run -all
+# Info: =================================================
+# Info:           Generic PLL Summary
+# Info: =================================================
+# Time scale of (top_tb.dut.pll_inst.pll_125_altera_pll_altera_pll_i_639.new_model.gpll.no_need_to_gen) is  1ps /  1ps
+# Info: hierarchical_name = top_tb.dut.pll_inst.pll_125_altera_pll_altera_pll_i_639.new_model.gpll.no_need_to_gen
+# Info: reference_clock_frequency = 50.0 MHz
+# Info: output_clock_frequency = 125 MHZ
+# Info: phase_shift = 0 ps
+# Info: duty_cycle = 50
+# Info: sim_additional_refclk_cycles_to_lock = 0
+# Info: output_clock_high_period = 4000.000000
+# Info: output_clock_low_period = 4000.000000
+add wave -position insertpoint sim:/top_tb/dut/*
+# Break key hit
+# Simulation stop requested.
+run
+# End time: 13:08:34 on Sep 10,2026, Elapsed time: 2:03:01
+# Errors: 0, Warnings: 23

@@ -1,0 +1,124 @@
+m255
+K4
+z2
+!s12c _opt
+Z0 !s99 nomlopt
+!s11f vlog 2025.2 2025.05, May 31 2025
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dC:/QuartusPrimeProjects/DE10nanoLedProject/simulation/questa
+T_opt
+!i145 1
+!i144 0
+!s110 1789018536
+Vl<D>e8_RV49B`d9hUWM^Z3
+04 6 4 work top_tb fast 0
+=1-e4a7a0201ed5-6aa241a6-34a-33c4
+R0
+!s12f OEM100
+!s12b OEM100
+!s124 OEM10U4 
+!s135 nogc
+o-quiet -auto_acc_if_foreign -work work -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work +acc
+tCvgOpt 0 defaultOptions 1107585188
+n@_opt
+OL;O;2025.2;82
+vdebounce
+2C:/QuartusPrimeProjects/DE10nanoLedProject/debounce.v
+Z2 !s110 1789018533
+!i10b 1
+!s100 F[H]^65E4=e7X2aOD:e480
+I1JGO<g7VeZdL:WzAlK2Kh2
+R1
+w1788928951
+8C:/QuartusPrimeProjects/DE10nanoLedProject/debounce.v
+FC:/QuartusPrimeProjects/DE10nanoLedProject/debounce.v
+!i122 2
+L0 1 59
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+Z4 OL;L;2025.2;82
+r1
+!s85 0
+31
+Z5 !s108 1789018533.000000
+!s107 C:/QuartusPrimeProjects/DE10nanoLedProject/debounce.v|
+!s90 -reportprogress|300|-work|work|+incdir+C:/QuartusPrimeProjects/DE10nanoLedProject|C:/QuartusPrimeProjects/DE10nanoLedProject/debounce.v|
+!i113 0
+Z6 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z7 !s92 -work work +incdir+C:/QuartusPrimeProjects/DE10nanoLedProject -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z8 tCvgOpt 0 defaultOptions 1085333592
+vpll_125
+2C:/QuartusPrimeProjects/DE10nanoLedProject/pll_125_sim/pll_125.vo
+Z9 !s110 1789018532
+!i10b 1
+!s100 LeY3GM[BLb@K0N4z>WK^l3
+Im^`jzE5Uo6;l5JHR:2Mg01
+R1
+w1788929158
+8C:/QuartusPrimeProjects/DE10nanoLedProject/pll_125_sim/pll_125.vo
+FC:/QuartusPrimeProjects/DE10nanoLedProject/pll_125_sim/pll_125.vo
+!i122 0
+L0 32 264
+R3
+R4
+r1
+!s85 0
+31
+Z10 !s108 1789018532.000000
+!s107 C:/QuartusPrimeProjects/DE10nanoLedProject/pll_125_sim/pll_125.vo|
+!s90 -reportprogress|300|C:/QuartusPrimeProjects/DE10nanoLedProject/pll_125_sim/pll_125.vo|
+!i113 0
+o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R8
+vtop
+2C:/QuartusPrimeProjects/DE10nanoLedProject/top.v
+R9
+!i10b 1
+!s100 C;POa[QXn936?z8KElH_H2
+I8cLBngUMdHje>k8XXRUC;0
+R1
+w1788928897
+8C:/QuartusPrimeProjects/DE10nanoLedProject/top.v
+FC:/QuartusPrimeProjects/DE10nanoLedProject/top.v
+!i122 1
+L0 1 109
+R3
+R4
+r1
+!s85 0
+31
+R10
+!s107 C:/QuartusPrimeProjects/DE10nanoLedProject/top.v|
+!s90 -reportprogress|300|-work|work|+incdir+C:/QuartusPrimeProjects/DE10nanoLedProject|C:/QuartusPrimeProjects/DE10nanoLedProject/top.v|
+!i113 0
+R6
+R7
+R8
+vtop_tb
+2C:/QuartusPrimeProjects/DE10nanoLedProject/tb_top.v
+R2
+!i10b 1
+!s100 XR94IBlDaKNJRg6HA3lCU2
+IE<MLOhB@de?5nC0EaPR:U1
+R1
+w1788929723
+8C:/QuartusPrimeProjects/DE10nanoLedProject/tb_top.v
+FC:/QuartusPrimeProjects/DE10nanoLedProject/tb_top.v
+!i122 3
+L0 3 115
+R3
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/QuartusPrimeProjects/DE10nanoLedProject/tb_top.v|
+!s90 -reportprogress|300|-work|work|+incdir+C:/QuartusPrimeProjects/DE10nanoLedProject|C:/QuartusPrimeProjects/DE10nanoLedProject/tb_top.v|
+!i113 0
+R6
+R7
+R8
